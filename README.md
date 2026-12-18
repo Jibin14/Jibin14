@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Jibin Shiju — MERN stack developer" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img src="assets/hero-dark.svg" width="100%" alt="Jibin Shiju — MERN stack developer. A black hole whose accretion disk is built from my contributions, one particle per day." />
+</picture>
 
 <h3 align="center">🪐 Hi, I'm Jibin — a MERN stack developer from Kannur, Kerala</h3>
 
@@ -20,7 +22,7 @@
 - 🚀 **Now building:** [Track-Food](https://github.com/Jibin14/Track-Food), with food ordering, nutrition tracking, an admin panel and a delivery-partner app
 - 🔭 **Exploring:** Redux Toolkit patterns, JWT auth and deploying to Render and Vercel
 - 🛰️ **Ask me about:** React, REST APIs, MongoDB data models
-- ⚡ **Fun fact:** every star in the galaxy at the bottom of this page is one day of my coding year
+- ⚡ **Fun fact:** the black hole's accretion disk up top is built from my real contributions, one particle per day, and the bright ones are my busiest days
 
 ### 🛰️ Tech stack
 
@@ -48,11 +50,5 @@
 | [**Rental-Car-website**](https://github.com/Jibin14/Rental-Car-website) | Car rental site with listings and contact pages | React · Redux · Bootstrap |
 | [**Shoppy**](https://github.com/Jibin14/Shoppy) | Shopping storefront with validated forms | React · Redux · Formik |
 | [**Student-Login-website**](https://github.com/Jibin14/Student-Login-website) | Student portal with login and profile dashboard | React · Redux · Bootstrap |
-
-### ✨ Contribution galaxy
-
-<p align="center">
-  <img src="assets/galaxy.svg" width="100%" alt="Contribution galaxy: each day of the last year drawn as a star" />
-</p>
 
 <p align="center"><sub>🌠 Thanks for visiting this corner of the universe.</sub></p>
